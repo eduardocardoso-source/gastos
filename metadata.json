@@ -1,0 +1,5 @@
+{
+  "name": "Controle de Gastos Mensal",
+  "description": "Um aplicativo intuitivo para gerenciar suas finanças pessoais, acompanhar gastos por categoria e visualizar seu saldo mensal.",
+  "requestFramePermissions": []
+}
